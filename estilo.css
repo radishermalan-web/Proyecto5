@@ -1,0 +1,375 @@
+body{               /*CSS version 3*/
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.inicio{
+    background: linear-gradient(to left, rgb(255, 119, 0) 5%, rgb(255, 255, 255) 50%);
+    padding: 10px;
+    height: 200px;
+    position: sticky;
+    flex-wrap: wrap;
+    top: 0;
+    z-index: 1;
+}
+.inicioTexto>h2{
+    text-shadow: 2px 2px 5px rgb(0, 0, 0);
+    font-size: 5vw;
+    margin: 0;
+    color: orange;
+    max-font-size: 40px;
+}
+.contenedorInicio{
+    display: flex;
+}
+.contenedorInicio>i{
+    font-size: 12vw;
+    margin-left: 30px;
+    color: orange;
+    max-font-size: 40px;
+}
+.navegacion{
+    padding: 30px;
+    position: sticky;
+    top: 220;
+    background-color: rgba(208, 208, 208, 0.856);
+    text-align: center;
+    font-size: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+    z-index: 1;
+}
+.inicioTexto>h2>span{
+    color: rgb(0, 0, 0);
+}
+.botonNav>a>span:hover{
+    transition: 0.3s ease;
+    color: rgb(255, 247, 0);
+    text-shadow: 2px, 2px, 2px, rgb(0, 0, 0);
+}
+.botonNav>a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    
+}
+.botonNav>a:hover{
+    transition: 0.3s ease;
+    color: rgb(255, 121, 64);
+}
+.botonNav:hover{
+    transition: 0.3s ease;
+    transform: scale(1.05);
+    transition: transform 0.3 ease;    
+}
+.acercaDeContenido{
+    place-self: center;
+    color: white;
+    padding: 20px;
+    width: 30%;
+    background-color: black;
+    border-radius: 30px;
+    text-align: center;
+
+}
+.tiendaCosoArriba{
+    font-weight: bolder;
+    text-decoration-line: underline;
+    font-size: 30px;
+    margin-left: 30px;
+}
+.tienda{            /* aca controla el color, tamaño, comportamientode la seccion baja de servicios/tiendas etc...*/
+    border-radius: 10px;
+    background-color: rgb(227, 106, 0);
+    width: 100%;
+}
+.producto{
+    text-align: center;
+}
+.producto>img{
+    border-radius: 20px;
+}
+h5{
+    color: white;
+    font-size: 30px;
+}
+.precio{
+    display: flex;
+}
+.precio>h5{
+    color: black;
+    margin: 30px;
+}
+#detalle{
+    font-weight: lighter;
+    margin-left: -10px;
+    font-size: 20px;
+}
+.descripcion{
+    color: black;
+    font-size: 5px;
+    margin: 10px;
+    width: fit-content;
+}
+.contenido>h5{
+    color: black;
+}
+.contenido:hover{  /*Esto controla los botones que tiene la tienda y su comportamiento*/
+    transition: 0.5s;
+    background-color: rgb(159, 115, 57);
+    cursor: pointer;
+    transform: scale(1.05);
+    border: 2;
+    border-color: rgb(0, 0, 0);
+    border-style: solid;
+    
+}
+.contenido{
+    margin: 10px;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    border-radius: 30px;
+    height: 100%;
+    border: 2;
+
+    will-change: transform;
+    transition: 0.2s;
+    border-color: white;
+    
+}
+.productos{
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    justify-content: center;
+    display: grid;  
+    flex-wrap: wrap;
+    border-radius: 30px;
+    gap: 10px;
+}
+.contenido>i{
+    font-size: 70px;
+}
+#Titulo{
+    margin-left: 30px;
+}
+#DescripcionH5{
+    color: black;
+    font-weight: lighter;
+    font-size: 20px;
+}
+#catalogo{
+    color: white;
+    margin: 30px;
+    font-size: 50px;
+}
+.tituloTienda{
+    display: flex;
+    flex-wrap: wrap;
+}
+.tituloTienda>i{
+    margin-top: 20px;
+    font-size: 90px;
+    color: white;
+}
+.testimonios{
+    display: grid;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 30px;
+}
+.testContenido{
+    margin: 30px;
+}
+.nombre{
+    font-size: 30px;
+}
+.test{
+    background-color: rgb(255, 253, 209);
+    border-radius: 30px;
+}
+.testimoniosTitulo>i{
+    font-size: 60px;
+}
+.testContenido>i{
+    font-size: 50px;
+    margin-left: 30px;
+}
+.testimoniosTitulo{
+    display: flex;
+    color: white;
+}
+.testimoniosContenedorDeTitulo{
+    margin: 30px;
+}
+.coso>h2{
+    color: white;
+}
+.testimoniosTitulo>h2{
+    font-size: 40px;
+}
+.trabajadores{
+    display: grid;
+    flex-wrap: wrap;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+
+}
+.tituloTarjeta{
+    background-color: rgb(190, 144, 79);
+    margin: 20px;
+    border-radius: 5px;
+    display: flex;
+}
+.tituloTarjeta>i{
+    font-size: 60px;
+}
+.tituloTarjeta>h3{
+    margin: 20px;
+}
+.contenidoTarjeta{ /*Esto controla la tarjeta de trabajadores, y hacia abajo toodoo*/
+    background-color: rgb(190, 161, 67);
+    margin: 20px;
+    border-radius: 10px;
+}
+.contenidoTarjeta>h3{
+    margin: 30px;
+}
+.tarjetaTrabajador{
+    margin-top: 30px;
+    width: 90%;
+    background-color: rgb(249, 255, 138);
+    gap: 30px;
+    border-radius: 30px;
+}
+.trabajadorContactos>img:hover{
+    transition: 0.5s;
+    cursor: pointer;
+    background-color: white;
+    border-radius: 10px;
+    transform: scale(1.3);
+
+}
+.trabajadorContactos>img{
+    transition: 0.3s;
+}
+.trabajadorContactos{
+    background-color: rgb(133, 127, 73);
+    border-radius: 10px;
+    text-align: center;
+    font-size: 30px;
+    transition: 0.2s;
+}
+.entitulador{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+}
+.imagen{
+    font-size: 100px;
+    color: white;
+    
+}
+.tituloTrabajadores{
+    margin-left: 60px;
+    font-size: 40px;
+
+}
+.tituloTrabajadores>i{
+    color: white;
+    font-size: 60px;
+}
+.tituloTrabajadores>h4{
+    color: white;
+
+}
+
+.destacados{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    grid-template-columns: repeat(1fr, 1, 1fr);
+    gap: 10px;
+}
+.contenidoDestacado:hover{
+    transition: 0.3s;
+    cursor: pointer;
+    background-color: rgb(133, 136, 99);
+    transform: scale(1.1);
+}
+.contenidoDestacado{
+    width: 100%;
+    background-color: white;
+    width: 30%;
+    border: 2px;
+    border-color: black;
+    border-radius: 20px;
+    border-style: solid;
+    transition: transform 0.7s ease;
+}
+.destacadosTitulo{
+    margin: 30px;
+    font-size: 30px;
+}
+.contenidoMargin>h5{
+    color: black;
+}
+.contenidoMargin{
+    margin: 30px;
+}
+.descripcionDestacado>h5{
+    color: black;
+}
+.navegacion2{
+    margin: 30px;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+.botonNav2>a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.botonNav2{
+    background-color: rgb(99, 99, 99);
+    border-radius: 10px;
+    padding: 30px;
+    transition: 0.2s ease;
+}
+.botonNav2:hover{
+    background-color: black;
+    transform: scale(1.2);
+    transition: 0.2s ease;
+}
+.local{
+    overflow-y: hidden;
+    overflow-x: auto;
+    width: 100%;
+    margin-top: 30px;
+    height: 70vh;
+    background-color: rgb(165, 78, 31);
+
+}
+.localTitulo{
+    color: rgb(255, 255, 255);
+    margin: 30px;
+}
+.galeria{
+    border: 5px;
+    border-style: solid;
+    margin: 30px;
+    display: flex;
+    width: 500vh;
+
+}
+.imagenGaleria{
+    width: 100vh;
+}
